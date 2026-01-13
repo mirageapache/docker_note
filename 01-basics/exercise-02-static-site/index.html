@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一個 Docker 網站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="docker-icon">🐳</div>
+        <h1>歡迎來到我的 Docker 網站！</h1>
+        <p class="subtitle">這是使用 Docker 容器化的靜態網站</p>
+        
+        <div class="info-card">
+            <h2>關於這個專案</h2>
+            <ul>
+                <li>✅ 使用 Nginx Alpine 作為基礎鏡像</li>
+                <li>✅ 透過 Dockerfile 構建自定義鏡像</li>
+                <li>✅ 端口映射：容器 80 → 主機 8080</li>
+                <li>✅ 輕量級、快速部署</li>
+            </ul>
+        </div>
+
+        <div class="commands">
+            <h3>使用的 Docker 指令：</h3>
+            <code>docker build -t my-static-site .</code>
+            <code>docker run -d -p 8080:80 my-static-site</code>
+        </div>
+
+        <div class="success-message">
+            <p>🎉 恭喜！你已經成功容器化了你的第一個網站！</p>
+        </div>
+
+        <button onclick="showMessage()">點擊測試 JavaScript</button>
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

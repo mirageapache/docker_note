@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Volume 測試</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔄 Docker Volume 熱更新測試</h1>
+        <p class="subtitle">嘗試修改這個文件，然後刷新瀏覽器查看變化！</p>
+        
+        <div class="test-box">
+            <h2>測試步驟：</h2>
+            <ol>
+                <li>確保容器正在運行（使用 Volume 掛載）</li>
+                <li>修改這個 HTML 文件的任何內容</li>
+                <li>保存文件</li>
+                <li>刷新瀏覽器 - 變化應該立即生效！✨</li>
+            </ol>
+        </div>
+
+        <div class="info-card">
+            <h3>📝 試試修改這些內容：</h3>
+            <p id="editable-text">這是一段可以修改的文字 - 改變我試試看！</p>
+            <p class="highlight">當前時間：<span id="time"></span></p>
+        </div>
+
+        <div class="success-box">
+            <p>✅ 如果你能看到你的修改，那麼 Volume 掛載成功了！</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

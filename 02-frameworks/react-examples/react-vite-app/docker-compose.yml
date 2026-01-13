@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  # 開發環境
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: react-vite-dev
+    ports:
+      - "5173:5173"
+    volumes:
+      # 掛載源代碼，實現熱更新
+      - .:/app
+      # 使用匿名卷保護 node_modules，防止被主機覆蓋
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      - VITE_API_URL=http://localhost:3001
+    # 確保使用 --host 參數
+    command: npm run dev -- --host
+
+  # 生產環境
+  prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: react-vite-prod
+    ports:
+      - "8080:80"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
